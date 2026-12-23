@@ -1,0 +1,13 @@
+# Python 3.12. Install PyTorch separately for the target CUDA version.
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==23.0.1
+akshare==1.16.89
+baostock==0.9.4
+requests==2.32.5
+beautifulsoup4==4.15.0
+lxml==6.1.1
+matplotlib==3.10.0
+Pillow==11.3.0
+pypdfium2==5.14.0
+python-docx==1.2.0

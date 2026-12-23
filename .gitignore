@@ -1,0 +1,26 @@
+# Local datasets, all generated results and publisher PDFs
+/data/
+/output/
+/references/papers/
+
+# Local credentials, environments and tools
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+*.pem
+*.key
+~$*
+Thumbs.db
+.DS_Store
+/tmp/

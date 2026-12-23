@@ -1,0 +1,45 @@
+field,中文名,类型,单位,定义,适用范围
+TOTAL_MARKET_CAP,总市值,原始市值,元,东方财富 TOTAL_MARKET_CAP 等于 A股不复权收盘价×总股本,全部
+NOTLIMITED_MARKETCAP_A,流通A股市值,原始市值,元,东方财富 NOTLIMITED_MARKETCAP_A,全部
+TOTAL_SHARES,总股本,原始市值,股,东方财富 TOTAL_SHARES,全部
+FREE_SHARES_A,流通A股股本,原始市值,股,东方财富 FREE_SHARES_A,全部
+PARENT_NETPROFIT_TTM,近十二月归母净利润,中间量,元,TTM(profit.PARENT_NETPROFIT),全部
+PARENT_EQUITY_LF,期末归母权益,中间量,元,balance.TOTAL_PARENT_EQUITY,全部
+OPERATE_INCOME_TTM,近十二月营业收入,中间量,元,TTM(profit.OPERATE_INCOME),全部
+NETCASH_OPERATE_TTM,近十二月经营现金流净额,中间量,元,TTM(cashflow.NETCASH_OPERATE),全部
+PARENT_NETPROFIT_SQ,单季归母净利润,中间量,元,SQ(profit.PARENT_NETPROFIT),全部
+CASH_DIVIDEND_TTM_EST,近十二月派息估计,中间量,元,按除息日滚动汇总每10股现金分红÷10×登记日总股本,估算
+REV_1,一日反转,反转动量,小数,1−P(t)/P(t−1),交易日
+REV_5,五日反转,反转动量,小数,1−P(t)/P(t−5),交易日
+REV_20,二十日反转,反转动量,小数,1−P(t)/P(t−20),交易日
+MOM_120_20,跳过近一月的中期动量,反转动量,小数,P(t−20)/P(t−120)−1,交易日
+TURN_20,二十日平均换手,换手,小数,MA20(U),交易日
+TURN_RATIO_5_20,短期换手变化,换手,小数,MA5(U)/MA20(U)−1,交易日
+TURN_RATIO_20_120,中期换手变化,换手,小数,MA20(U)/MA120(U)−1,交易日
+TURN_STD_20,换手波动,换手,小数,STD20(U),交易日
+VOLATILITY_20,收益波动,波动流动性,小数,STD20(R),交易日
+AMOUNT_20,平均成交额,波动流动性,元,MA20(amount),交易日
+ILLIQ_20,非流动性,波动流动性,1/元,MA20(abs(R)/amount),交易日
+CORR_RET_TURN_20,收益换手相关系数,波动流动性,相关系数,二十日 R 与 U 的 Pearson 相关系数,交易日
+ROE_TTM,净资产收益率,盈利杠杆,小数,归母净利润TTM/平均归母权益,两期归母权益均为正
+ROA_TTM,总资产净利率,盈利杠杆,小数,合并净利润TTM/平均总资产,全部
+DEBT_RATIO,资产负债率,盈利杠杆,小数,负债合计/总资产,全部
+REVENUE_GROWTH_TTM,营业收入同比,成长,小数,营业收入TTM/上年同期营业收入TTM−1,全部
+ASSET_GROWTH_YOY,资产同比,成长,小数,总资产/上年同期总资产−1,全部
+PROFIT_CHANGE_SQ,单季归母利润改善,成长,小数,单季归母利润同比差额/上年同期末总资产,全部
+ROE_CHANGE_YOY,盈利能力改善,成长,小数,ROE_TTM减上年同期ROE_TTM,两期ROE均有效
+GROSS_MARGIN_TTM,毛利率,经营质量,小数,(营业收入TTM−营业成本TTM)/营业收入TTM,通用
+CFO_ASSET_TTM,经营现金流资产比,经营质量,小数,经营现金流净额TTM/平均总资产,通用
+INVENTORY_RATIO,存货占比,经营质量,小数,期末存货/总资产,通用
+RECEIVABLE_RATIO,应收占比,经营质量,小数,期末应收账款/总资产,通用
+RD_RATIO_TTM,研发强度,经营质量,小数,研发费用TTM/营业收入TTM,通用
+REPORT_AGE,财报年龄,事件,交易日,t−最新报告生效日τ,有可见报告
+RETURN_SINCE_REPORT,财报生效以来收益,事件,小数,P(t)/P(τ−1)−1,有可见报告
+RETURN_BEFORE_REPORT,财报生效前收益,事件,小数,P(τ−1)/P(τ−21)−1,有可见报告
+EP_TTM,盈利收益率,估值,小数,归母净利润TTM/总市值,全部
+BP_LF,账面市值比,估值,小数,最新归母权益/总市值,全部
+SP_TTM,销售收益率,估值,小数,营业收入TTM/总市值,全部
+CFP_TTM,经营现金流收益率,估值,小数,经营现金流净额TTM/总市值,全部
+SIZE,公司规模,规模,自然对数,ln(总市值元),全部
+FLOAT_RATIO,流通A股比例,规模,小数,东方财富流通A股股本/东方财富总股本,全部
+DIV_YIELD_TTM_EST,现金股息率估算,分红,小数,近十二月派息估计/总市值,估算
